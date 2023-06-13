@@ -1,8 +1,10 @@
 User Stories
 
-Users
+***
 
-Sign Up
+**Users**
+
+`Sign Up`
 
     As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
         When I'm on the /signup page:
@@ -13,7 +15,7 @@ Sign Up
             I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
             So that I can try again without needing to refill forms I entered valid data into.
 
-Log in
+`Log in`
 
     As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
         When I'm on the /login page:
@@ -24,30 +26,32 @@ Log in
             I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
                 So that I can try again without needing to refill forms I entered valid data into.
 
-Demo User
+`Demo User`
 
     As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
         When I'm on either the /signup or /login pages:
             I can click on a Demo User button to log me in and allow me access as a normal user.
                 So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-Log Out
+`Log Out`
 
     As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
         While on any page of the site:
             I can log out of my account and be redirected to a page displaying recent FauxTweets.
                 So that I can easily log out to keep my information secure.
 
-Posts
+***
 
-Create Posts
+**Posts**
+
+`Create Posts`
 
     As a logged in user, I want to be able to post new videos.
         When I'm on the /new-post page:
             I can write and submit a new video and caption.
                 So that I can share my thoughts and memes with my friends.
 
-Viewing Posts
+`Viewing Posts`
 
     As a logged in or logged out user, I want to be able to view a selection of the most recent Posts.
         When I'm on the / page:
@@ -59,30 +63,32 @@ Viewing Posts
             I can view the content of the posts, as well as the associated comments and likes.
                 So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
 
-Updating posts
+`Updating posts`
 
     As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post in the users profile.
         When I'm on the, /posts/:id, or /users/:id/posts pages:
             I can click "Edit" to make permanent changes to posts I have posted.
                 So that I can fix any errors I make in my posts.
 
-Deleting posts
+`Deleting posts`
 
     As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the post anywhere that post appears.
         When I'm on the /post, /post/:id, or /users/:id/post pages:
             I can click "Delete" to permanently delete a post I have posted.
                 So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-Comments
+***
 
-Create Comments
+**Comments**
+
+`Create Comments`
 
     As a logged in user, I want to be able to post new comments.
         When I'm on the /posts/:id/comments page:
             I can write and submit a new comment.
                 So that I can share my thoughts with my friends.
 
-Viewing Comments
+`Viewing Comments`
 
     As a logged in or logged out user, I want to be able to view a selection of the most recent comment.
         When I'm on the /posts/:id/comments page:
@@ -94,14 +100,14 @@ Viewing Comments
             I can view the content of the posts, as well as the associated comments.
                 So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
 
-Updating Comments
+`Updating Comments`
 
     As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment in the post.
         When I'm on the, /posts/:id/comments, or /users/:id/posts/:id/comments pages:
             I can click "Edit" to make permanent changes to comments I have made.
                 So that I can fix any errors I make in my comments.
 
-Deleting Comments
+`Deleting Comments`
 
     As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the post anywhere that post appears.
         When I'm on the /post, /post/:id/comments, or /users/:id/post/:id/comments pages:

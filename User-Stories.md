@@ -1,8 +1,6 @@
-User Stories
+# **User Stories**
 
-***
-
-**Users**
+### **Users**
 
 `Sign Up`
 
@@ -42,7 +40,7 @@ User Stories
 
 ***
 
-**Posts**
+### **Posts**
 
 `Create Posts`
 
@@ -79,7 +77,7 @@ User Stories
 
 ***
 
-**Comments**
+### **Comments**
 
 `Create Comments`
 

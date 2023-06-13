@@ -39,6 +39,7 @@ Log Out
                 So that I can easily log out to keep my information secure.
 
 Posts
+
 Create Posts
 
     As a logged in user, I want to be able to post new videos.
@@ -73,6 +74,7 @@ Deleting posts
                 So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 Comments
+
 Create Comments
 
     As a logged in user, I want to be able to post new comments.

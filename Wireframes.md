@@ -1,4 +1,4 @@
-**# Wireframes**
+# **Wireframes**
 
 ![login](https://github.com/ImTheChosen0ne/Capstone-project/assets/123027094/19a8bacd-41b3-4c61-b904-5d4370464797)
 ![signup](https://github.com/ImTheChosen0ne/Capstone-project/assets/123027094/51bf3b52-e0f3-44ae-bcc0-0f235a891503)

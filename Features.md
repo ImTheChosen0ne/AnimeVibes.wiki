@@ -27,16 +27,20 @@
 
     Logged in users can favorite/like posts.
 
-6. Messaging
+6. Search
+
+    Users can search posts and users.
+
+7. Messaging
 
     Users can direct message one another.
     Users can edit/delete messages.
 
 # **Bonus Features**
-7. AWS Implementation
+8. AWS Implementation
 
     When submitting a post, logged in users can upload image files of approved file extensions.
 
-8. Sockets
+9. Sockets
 
    Socket implementation with direct messaging

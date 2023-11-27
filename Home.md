@@ -1,1 +1,1 @@
-Welcome to the Capstone-project wiki!
+Welcome to the AnimeVibes wiki!
